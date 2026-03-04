@@ -1,1 +1,1 @@
-print("Hello from Tej Python Project")
+print("Hello from Tej Python Project - CI test")
