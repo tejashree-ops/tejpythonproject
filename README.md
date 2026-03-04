@@ -1,0 +1,1 @@
+This is my Python project for the Git version control lab.
